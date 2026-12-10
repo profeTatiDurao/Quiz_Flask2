@@ -487,11 +487,11 @@
 
         <form id="quizForm" onsubmit="return false;">
 
-            <!-- Pergunta 1 -->
+            <!-- Pergunta 1 (Correta: B) -->
             <div class="pergunta" id="q1box">
                 <p class="enunciado">1) 🧹 Antes de montar a linha do CSV, o código Python executa <code>save_text = save_text.replace("\n", " ")</code>. Por que substituir <code>\n</code> (quebra de linha) por um espaço é essencial ao salvar em um arquivo <code>.csv</code>?</p>
-                <label class="opcao"><input type="radio" name="q1" value="a"> Porque no formato CSV cada quebra de linha (<code>\n</code>) representa o início de um novo registro; sem isso, um texto com Enter quebraria a estrutura das colunas.</label>
-                <label class="opcao"><input type="radio" name="q1" value="b"> Porque o Python não permite salvar letras maiúsculas dentro de arquivos de texto.</label>
+                <label class="opcao"><input type="radio" name="q1" value="a"> Porque o Python não permite salvar letras maiúsculas dentro de arquivos de texto.</label>
+                <label class="opcao"><input type="radio" name="q1" value="b"> Porque no formato CSV cada quebra de linha (<code>\n</code>) representa o início de um novo registro; sem isso, um texto com Enter quebraria a estrutura das colunas.</label>
                 <label class="opcao"><input type="radio" name="q1" value="c"> Para apagar todo o texto digitado pelo usuário antes de gravar no arquivo.</label>
                 <label class="opcao"><input type="radio" name="q1" value="d"> Porque o método <code>jsonify()</code> trava se houver espaços em branco na frase.</label>
             </div>
@@ -510,21 +510,21 @@
                 </div>
             </div>
 
-            <!-- Pergunta 3 -->
+            <!-- Pergunta 3 (Correta: D) -->
             <div class="pergunta" id="q3box">
                 <p class="enunciado">3) 📦 Na requisição <code>$.ajax</code> do jQuery, o objeto <code>save_data</code> é passado dentro de <code>data: JSON.stringify(save_data)</code>. Qual é a função do <code>JSON.stringify()</code>?</p>
-                <label class="opcao"><input type="radio" name="q3" value="a"> Converter o objeto JavaScript <code>save_data</code> em uma string no formato JSON para que possa ser transmitida no corpo da requisição HTTP.</label>
-                <label class="opcao"><input type="radio" name="q3" value="b"> Exibir um alerta na tela perguntando se o usuário deseja recarregar a página.</label>
-                <label class="opcao"><input type="radio" name="q3" value="c"> Transformar o arquivo CSV do servidor em uma imagem PNG.</label>
-                <label class="opcao"><input type="radio" name="q3" value="d"> Apagar os campos <code>date</code>, <code>text</code> e <code>emotion</code> antes do envio.</label>
+                <label class="opcao"><input type="radio" name="q3" value="a"> Exibir um alerta na tela perguntando se o usuário deseja recarregar a página.</label>
+                <label class="opcao"><input type="radio" name="q3" value="b"> Transformar o arquivo CSV do servidor em uma imagem PNG.</label>
+                <label class="opcao"><input type="radio" name="q3" value="c"> Apagar os campos <code>date</code>, <code>text</code> e <code>emotion</code> antes do envio.</label>
+                <label class="opcao"><input type="radio" name="q3" value="d"> Converter o objeto JavaScript <code>save_data</code> em uma string no formato JSON para que possa ser transmitida no corpo da requisição HTTP.</label>
             </div>
 
-            <!-- Pergunta 4 -->
+            <!-- Pergunta 4 (Correta: C) -->
             <div class="pergunta" id="q4box">
                 <p class="enunciado">4) 🔄 No callback <code>success</code> do <code>$.ajax</code>, após exibir <code>alert("Sua entrada foi salva com sucesso!")</code>, o código executa <code>window.location.reload()</code>. Qual é o efeito prático disso na página?</p>
-                <label class="opcao"><input type="radio" name="q4" value="a"> Recarrega a página atual para que a rota <code>/</code> leia novamente o CSV atualizado e exiba a nova entrada no histórico.</label>
-                <label class="opcao"><input type="radio" name="q4" value="b"> Fecha a aba do navegador e encerra o servidor Flask automaticamente.</label>
-                <label class="opcao"><input type="radio" name="q4" value="c"> Desfaz o salvamento removendo a última linha gravada no arquivo CSV.</label>
+                <label class="opcao"><input type="radio" name="q4" value="a"> Fecha a aba do navegador e encerra o servidor Flask automaticamente.</label>
+                <label class="opcao"><input type="radio" name="q4" value="b"> Desfaz o salvamento removendo a última linha gravada no arquivo CSV.</label>
+                <label class="opcao"><input type="radio" name="q4" value="c"> Recarrega a página atual para que a rota <code>/</code> leia novamente o CSV atualizado e exiba a nova entrada no histórico.</label>
                 <label class="opcao"><input type="radio" name="q4" value="d"> Redireciona o usuário para uma página de erro 404.</label>
             </div>
 
@@ -541,11 +541,11 @@
                 </div>
             </div>
 
-            <!-- Pergunta 6 -->
+            <!-- Pergunta 6 (Correta: B) -->
             <div class="pergunta" id="q6box">
                 <p class="enunciado">6) 🚨 Observe o bloco <code>error: function(result){ alert(result.responseJSON.message) }</code> no <code>$.ajax</code>. Quando essa função é disparada?</p>
-                <label class="opcao"><input type="radio" name="q6" value="a"> Quando o servidor Flask responde com um código de erro HTTP (como <code>400</code> ou <code>500</code>), permitindo ler a mensagem de erro retornada no JSON.</label>
-                <label class="opcao"><input type="radio" name="q6" value="b"> Toda vez que o salvamento funciona perfeitamente com status <code>200</code>.</label>
+                <label class="opcao"><input type="radio" name="q6" value="a"> Toda vez que o salvamento funciona perfeitamente com status <code>200</code>.</label>
+                <label class="opcao"><input type="radio" name="q6" value="b"> Quando o servidor Flask responde com um código de erro HTTP (como <code>400</code> ou <code>500</code>), permitindo ler a mensagem de erro retornada no JSON.</label>
                 <label class="opcao"><input type="radio" name="q6" value="c"> Antes mesmo do usuário clicar no botão <code>#save_button</code>.</label>
                 <label class="opcao"><input type="radio" name="q6" value="d"> Apenas quando o usuário digita um texto sem nenhuma quebra de linha.</label>
             </div>
@@ -561,6 +561,21 @@
     </div>
 
     <script>
+        function embaralharAlternativas() {
+            document.querySelectorAll(".pergunta").forEach(box => {
+                const opcoes = Array.from(box.querySelectorAll("label.opcao"));
+                if (opcoes.length > 1) {
+                    for (let i = opcoes.length - 1; i > 0; i--) {
+                        const j = Math.floor(Math.random() * (i + 1));
+                        [opcoes[i], opcoes[j]] = [opcoes[j], opcoes[i]];
+                    }
+                    opcoes.forEach(op => box.appendChild(op));
+                }
+            });
+        }
+
+        window.addEventListener("DOMContentLoaded", embaralharAlternativas);
+
         function atualizarTelemetria() {
             const feitas = [
                 !!document.querySelector('input[name="q1"]:checked'),
@@ -582,12 +597,12 @@
 
         function corrigir() {
             const gabarito = {
-                q1: { tipo: "radio", resposta: "a", display: "a" },
+                q1: { tipo: "radio", resposta: "b", display: "b" },
                 q2: { tipo: "text",  resposta: "a", display: '"a"' },
-                q3: { tipo: "radio", resposta: "a", display: "a" },
-                q4: { tipo: "radio", resposta: "a", display: "a" },
+                q3: { tipo: "radio", resposta: "d", display: "d" },
+                q4: { tipo: "radio", resposta: "c", display: "c" },
                 q5: { tipo: "text",  resposta: "true", display: "True" },
-                q6: { tipo: "radio", resposta: "a", display: "a" }
+                q6: { tipo: "radio", resposta: "b", display: "b" }
             };
 
             let pontos = 0;
